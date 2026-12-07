@@ -1,2 +1,0 @@
-# kareemweb
-My meme archive.
